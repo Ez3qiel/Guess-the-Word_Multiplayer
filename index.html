@@ -554,9 +554,29 @@
 
 <script type="module">
 
-/* =====================================================================
-   FIREBASE CONFIG — cole aqui os dados do seu projeto (veja o passo a passo)
-   ===================================================================== */
+/* =====================================================================*/
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCiuqJMT-mLJdn7d_-CvUL7kfotGsjRRi4",
+  authDomain: "github-games-7c5b6.firebaseapp.com",
+  databaseURL: "https://github-games-7c5b6-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "github-games-7c5b6",
+  storageBucket: "github-games-7c5b6.firebasestorage.app",
+  messagingSenderId: "501738871375",
+  appId: "1:501738871375:web:7b14f2d2043f7db54e283a",
+  measurementId: "G-QEFK7PWFCQ"
+};
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+  /* ===================================================================== */
 const FIREBASE_CONFIG = {
   apiKey: "COLE_AQUI",
   authDomain: "COLE_AQUI",
